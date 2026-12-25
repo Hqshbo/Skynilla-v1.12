@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "hyperion:enchanted_redstone"
+  },
+  "result": {
+    "id": "hyperion:enchanted_redstone_block",
+    "count": 1
+  }
+}

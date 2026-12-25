@@ -1,0 +1,18 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 24
+  },
+  "gives": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "hyperion:harvesting": 1
+      }
+    }
+  },
+  "max_uses": 3,
+  "xp": 2,
+  "reputation_discount": 0.2
+}

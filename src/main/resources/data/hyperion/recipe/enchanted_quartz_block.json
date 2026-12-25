@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "hyperion:enchanted_quartz"
+  },
+  "result": {
+    "id": "hyperion:enchanted_quartz_block",
+    "count": 1
+  }
+}
